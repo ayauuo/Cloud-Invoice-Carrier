@@ -30,7 +30,7 @@ internal static class AppEnvConfig
     public static AppMode Mode { get; private set; } = AppMode.Carrier;
 
     /// <summary>Windows「印表機與掃描器」中顯示的 TSC 印表機名稱。</summary>
-    public static string TscWindowsPrinterName { get; private set; } = "TSC TTP-345";
+    public static string TscWindowsPrinterName { get; private set; } = "TSC TH340";
 
     public static int TscDpi { get; private set; } = 300;
 
